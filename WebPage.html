@@ -1,0 +1,275 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<style>
+#Div{
+width: 100vw;
+background-image: url(Demo\ image.jpg);
+/* background-color: coral; */
+height: 70vh;
+background-size: cover;
+background-position: center;
+}
+#navDiv{
+    width: 100vw;
+    height: 10vh;
+}
+#d1{
+    float: left;
+    width: 30vw;
+    display: flex;
+    justify-content: space-around;
+    color:white;
+}
+#d2{
+    float: right;
+    margin-right: 0px;
+    width: 50vw;
+    display:flex ;
+    justify-content: space-around;
+    color:white;
+    
+}
+#divCenter{
+    float: left;
+    margin-top: 100px;
+    margin-left: 400px;
+    color:white;
+}
+#divBottom{
+    width:100vw;
+    height: 10vh;
+    background-color:orange;
+    display: flex;
+    /* justify-content: space-between; */
+}
+#b1{
+    width: 100px;
+    height: 50px;
+    border-radius: 10px;
+    color: orange;
+    background: transparent;
+    border: 3px solid orange;
+}
+#b2{
+    width: 150px;
+    height: 50px;
+    border-radius: 10px;
+    background-color: orange;
+    border: none;
+}
+#rightImg{
+    width: 400px;
+    position: absolute;
+    top: 250px;
+    right: 60px;
+    border: 10px solid black;
+    border-radius: 15px;
+}
+#div1{
+    /* background-color: aqua; */
+    width: 600px;
+    margin-top: 10px;
+}
+#circleimg1{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-left: 230px;
+    position: absolute;
+    border: 3px solid white;
+}
+#circleimg2{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-left: 270px;
+    position: absolute;
+    border: 3px solid white;
+}
+#circleimg3{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-left: 310px;
+    position: absolute;
+    border: 3px solid white;
+}
+#circleimg4{
+    width: 50px;
+    height: 50px;
+    border-radius: 50px;
+    margin-left: 350px;
+    position: absolute;
+    border: 3px solid white;
+}
+#div2{
+    width: 300px;
+    /* background-color: aqua; */
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+}
+#divCenter2{
+    /* background-color: aqua; */
+    width: 100vw;
+    height: 20vw;
+}
+#center2Img{
+    width: 250px;
+    height: 150px;
+    float: left;
+    margin-top: 100px;
+    margin-left: 500px;
+    border: 10px solid black;
+    border-radius: 15px;
+}
+#div2center{
+    width: 350px;
+    height: 20vw;
+    float: right;
+    margin-right: 500px;
+    margin-top: 50px;
+}
+#lastDiv{
+    width: 100vw;
+    height: 80vh;
+    /* background-color: aqua;    */
+}
+#lastDiv1{
+    width: 100vw;
+    height: 15vh;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    /* background-color:blanchedalmond; */
+}
+#ha{
+    color: orange;
+}
+#lastdivparent{
+    display: flex;
+    justify-content: space-around;
+}
+#lastDiv2{
+    margin-left: 500px;
+    border: 2px solid pink;
+    border-radius: 15px;
+    text-align: center;
+    width: 180px;
+    height: 270px;
+}
+#a{
+    background-color:lightblue ;
+}
+#b{
+    background-color:lightblue ;
+}
+#c{
+    background-color:lightblue ;
+}
+#d{
+    background-color:lightblue ;
+}
+#f{
+    background-color:lightblue ;
+}
+#lastDiv3{
+    margin-right: 300px;
+    float: right;
+    width: 500px;
+    height: 300px;
+    /* background-color: aquamarine; */
+    align-items: center;
+   position: relative;
+}
+#lastDiv4{
+    background-color: aquamarine;
+}
+</style>
+<body>
+    <div id="Div">
+        <div id="navDiv">
+            <div id="d1">
+                <h3>EBook</h3>
+            </div>
+                <div id="d2">
+                    <p>Home</p>
+                    <p>The Book</p>
+                    <p>Author</p>
+                    <p>Content</p>
+                    <button id="b1">Download</button>
+                </div>
+        </div>
+        <div id="divCenter">
+            <p>Lorem, ipsum.</p>
+            <h1>Lorem ipsum dolor sit amet.</h1>
+            <button id="b2">Discover More</button>
+        </div>
+    </div>
+    <div id="divBottom">
+        <div id="div1">
+            <img id="circleimg1" src="Dhoni jadeja image.webp" alt="Not Founded">
+            <img id="circleimg2" src="Dhoni jadeja image.webp" alt="Not Founded">
+            <img id="circleimg3" src="Dhoni jadeja image.webp" alt="Not Founded">
+            <img id="circleimg4" src="Dhoni jadeja image.webp" alt="Not Founded">
+        </div>
+        <div id="div2">
+            <h1>4.5</h1>    
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+             <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+             <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+             <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star-fill" viewBox="0 0 16 16">
+             <path d="M3.612 15.443c-.386.198-.824-.149-.746-.592l.83-4.73L.173 6.765c-.329-.314-.158-.888.283-.95l4.898-.696L7.538.792c.197-.39.73-.39.927 0l2.184 4.327 4.898.696c.441.062.612.636.282.95l-3.522 3.356.83 4.73c.078.443-.36.79-.746.592L8 13.187l-4.389 2.256z"/>
+            </svg>
+            <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-star" viewBox="0 0 16 16">
+            <path d="M2.866 14.85c-.078.444.36.791.746.593l4.39-2.256 4.389 2.256c.386.198.824-.149.746-.592l-.83-4.73 3.522-3.356c.33-.314.16-.888-.282-.95l-4.898-.696L8.465.792a.513.513 0 0 0-.927 0L5.354 5.12l-4.898.696c-.441.062-.612.636-.283.95l3.523 3.356-.83 4.73zm4.905-2.767-3.686 1.894.694-3.957a.56.56 0 0 0-.163-.505L1.71 6.745l4.052-.576a.53.53 0 0 0 .393-.288L8 2.223l1.847 3.658a.53.53 0 0 0 .393.288l4.052.575-2.906 2.77a.56.56 0 0 0-.163.506l.694 3.957-3.686-1.894a.5.5 0 0 0-.461 0z"/>
+            </svg>
+            <p>2,345 reviews</p>
+        </div>
+    </div>
+    <img id="rightImg" src="home appliances off image.png" alt="Not Founded">
+    <div id="divCenter2">
+         <img id="center2Img" src="home appliances off image.png" alt="Not Founded">
+         <div id="div2center">
+            <p>Lorem, ipsum.</p>
+            <h1>About The Book</h1>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Nesciunt nam repellendus distinctio, iusto corrupti deserunt magni nobis repellat fugit aut amet blanditiis saepe ipsam beatae commodi velit recusandae iste rerum itaque laudantium vero? Nesciunt reprehenderit facere repellat amet, quod possimus porro praesentium molestiae excepturi placeat aliquam repudiandae ipsam fugiat alias?</p>
+         </div>
+    </div>
+    <div id="lastDiv">
+        <div id="lastDiv1">
+            <h4 id="ha">What's Inside?</h4>
+            <h1 id="hb">Preview at glance</h1>
+        </div>
+        <div id="lastdivparent">
+            <div id="lastDiv2">
+            <h3 id="a">Introduction</h3>
+            <h3 id="b">Chapter 1: Win back your time</h3>
+            <h3 id="c">Chapter 2: work less do more</h3>
+            <h3 id="d">Chapter 3</h3>
+            <h3 id="f">Chapter 4</h3>
+        </div>
+        <div id="lastDiv3">
+            <h3>Introduction eBook</h3>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ab aliquam blanditiis sed ut magnam nam dolorum maiores quos cum!</p>
+            <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Aspernatur ab aliquam blanditiis sed ut magnam nam dolorum maiores quos cum!</p>
+            <div id="lastDiv4">
+                <h2>Lorem ipsum dolor sit, amet consectetur adipisicing elit. Magni, autem?</h2>
+            </div>
+            <p>Lorem ipsum dolor sit amet consectetur.</p>
+        </div>
+        </div>
+    </div>
+</body>
+</html>
